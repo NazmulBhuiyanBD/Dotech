@@ -42,7 +42,7 @@ A high-fidelity mobile marketplace application built with **Flutter** and **GetX
 
 | Username | Password | Access Level |
 | :--- | :--- | :--- |
-| `shl0145` | `1` | Default Test Account |
+| `Nazmul` | `1` | Default Test Account |
 | *(Any)* | *(Any)* | Create a new user via Sign-Up screen |
 
 ---
